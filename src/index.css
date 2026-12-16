@@ -1,0 +1,34 @@
+:root{
+  /*Colors*/
+--color-green: #8FFF24;
+--color-pink: #FF55DF;
+
+--color-text-blue: #19325C;
+--color-text-primary: #0B254B;
+--color-text-secondary: #090129;
+--color-text-details: #5E6E89;
+--color-text-footer: #EFEFEF;
+--color-text-white: #FFFFFF;
+
+--color-button: #780BF7;
+--color-button-hover: #430091;
+
+/*text family*/
+--font-family-display: 'orbitron', sans-serif;
+--font-family-base: 'poppins', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+  font-family: var(--font-family-display);
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
